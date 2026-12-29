@@ -1,0 +1,18 @@
+# Collective CHSH limit
+
+> Independent copies of a known finite-dimensional maximally correlated state are used for one CHSH score. Each party reports a sign even after every projection fails. No communication or additional entanglement is available.
+
+## Scientific routes
+
+- [Overview](README.md) gives the physical question and contrasting examples.
+- [Theorem](science/README.md) defines both coherence ratios, the measurement model, the all-block ceiling and the limiting order.
+- [Converse](science/ceiling.md) derives the weighted-column identity, explains the single unit coordinate and handles complex, biased, high-rank measurements.
+- [Protocol](science/measurements.md) derives the first-success strategy on one- or two-copy blocks, then proves a sharper deficit exponent with arbitrary collective control for two-level sources.
+- [Prior results](references/RELATED_WORK.md) evaluates the three-copy Bell-mixture bound and compares the two coherence scales. [Bibliography](references/references.bib)
+
+## Study and reproduction
+
+- [Learning guide](learning/README.md) bridges the Bell nonlocality review to the [30 milestones](learning/MILESTONES.md).
+- [Verification guide](verification/README.md) documents the [finite checks](verification/check.py).
+
+Preserve the distinction between an optimum at every finite block size and a limiting supremum. The general theorem gives the latter. Extra copies never improve the balanced dephased Bell source. Loss, unmatched labels, postselection or classical messages change the problem.
