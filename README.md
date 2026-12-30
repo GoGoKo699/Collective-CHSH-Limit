@@ -37,6 +37,12 @@ python -m pip install -r verification/requirements.txt
 python verification/check.py
 ```
 
+## Sequential use of dephased Bell pairs
+
+One visibility-1/2 pair has total unconditional CHSH excess at most √5 − 2, even with adaptive weak instruments across arbitrarily many rounds. The general collective budget remains open.
+
+[Derivation](science/sequential-budget.md) · [Bell-Advantage-Budget](https://github.com/GoGoKo699/Bell-Advantage-Budget)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
