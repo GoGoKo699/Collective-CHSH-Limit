@@ -126,4 +126,6 @@ Use M22, M27 and M28 to bound the mass of the singletons. Sum a geometric series
 
 ### M30 · What can a noisy Bell source supply?
 
+**Application.** Compare the single-round collective bound with the budget for one repeatedly measured pair. Identify where a multi-pair potential would be needed. [Check the argument](../science/sequential-budget.md).
+
 Join M10, M21 and M25–M29. Explain why perfect agreement supports a common flag, why dephasing can still cap the score, and when unequal weights make extra copies helpful. Identify which inference would fail with unmatched loss or free messages. See [the main results](../science/README.md) and [the noise comparison](../references/RELATED_WORK.md#why-the-noise-model-matters).

@@ -28,3 +28,7 @@ The [two-label score](../science/measurements.md#the-two-label-test) at contrast
 The first [ten milestones](MILESTONES.md#background-and-preliminaries) explain the Bell test and the operation budget. The [next twenty](MILESTONES.md#narrative-and-innovation) turn the example into a prediction for all measurements. The key question is whether one large joint measurement could mix many weak coherences and do even better.
 
 The review's two-qubit criterion cannot simply be applied to an arbitrarily large tensor power as if its dimension stayed two. The [column decomposition](../science/ceiling.md) instead separates the score into small geometric bounds while allowing all partners for each label. The example supplies the matching strategy in the limit. For two unequal populations the [weight-class pairing](../science/measurements.md#the-rate-for-two-levels) then determines how rapidly the best possible score approaches that limit.
+
+## Sequential use of dephased Bell pairs
+
+Read N. Brunner et al., [*Bell nonlocality*](https://arxiv.org/pdf/1303.2849), v3, §§II.C.1 and III.A.1–3. Compare the single-round collective bound with the budget for one repeatedly measured pair. Identify where a multi-pair potential would be needed. Then follow the [joint argument](../science/sequential-budget.md).
